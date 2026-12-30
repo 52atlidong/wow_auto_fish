@@ -1,8 +1,8 @@
-# AutoFishing for World of Warcraft Retail
+# wow_auto_fish
 
 English · [简体中文](README.zh-CN.md)
 
-AutoFishing pairs an in-game addon with a desktop helper. The addon displays a color marker in the upper-left corner of the game window. The helper reads the marker and listens for the bobber splash to cast, reel in, loot, and cast again. It sends keystrokes only when the game is in the foreground and the marker shows the expected state.
+This project automates fishing in World of Warcraft Retail. The AutoFishing addon displays a color marker in the upper-left corner of the game window. A desktop helper reads the marker and listens for the bobber splash to cast, reel in, loot, and cast again. It sends keystrokes only when the game is in the foreground and the marker shows the expected state.
 
 > **Account risk**
 >
