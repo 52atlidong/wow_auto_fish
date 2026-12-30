@@ -1,6 +1,6 @@
 ## Interface: 120105
 ## Title: AutoFishing
 ## Notes: 与桌面助手配合，使用 /afish 开始或停止钓鱼
-## Version: 0.1.0
+## Version: 1.0.0
 ## SavedVariables: AutoFishingRestore
 AutoFishing.lua

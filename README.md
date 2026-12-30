@@ -10,12 +10,12 @@ This project automates fishing in World of Warcraft Retail. The AutoFishing addo
 
 ## Choose a portable package
 
-If you downloaded the GitHub source archive, [build a portable package](#build-from-source) first. If you already have a package, **extract the entire ZIP**. Each package includes the addon, CPython 3.13, and the audio dependencies. No separate Python installation or developer tools are needed to run it.
+Download the ZIP for your platform from the table below and **extract the entire archive**. Each package includes the addon, CPython 3.13, and the audio dependencies. No separate Python installation or developer tools are needed to run it. If you downloaded GitHub's source archive, [build a portable package](#build-from-source) first.
 
 | Game client | Package | Start helper | Stop helper |
 | --- | --- | --- | --- |
-| Native Windows 10 or 11, x64 | `AutoFishing-Windows-x64.zip` | `Start.cmd` | `Stop.cmd` |
-| CrossOver on Apple Silicon, macOS 14 or later | `AutoFishing-macOS-arm64.zip` | `启动钓鱼.command` | `关闭钓鱼.command` |
+| Native Windows 10 or 11, x64 | [AutoFishing-Windows-x64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-Windows-x64.zip) | `Start.cmd` | `Stop.cmd` |
+| CrossOver on Apple Silicon, macOS 14 or later | [AutoFishing-macOS-arm64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-macOS-arm64.zip) | `启动钓鱼.command` | `关闭钓鱼.command` |
 
 The addon and helper display messages in Chinese.
 

@@ -8,12 +8,12 @@
 
 ## 选择便携包
 
-如果你下载的是 GitHub 源码，请先按文末说明构建便携包。如果已有对应的便携包，请**完整解压**。两个包均内置 CPython 3.13、声音识别依赖和 AutoFishing 插件。首次启动及日常钓鱼均可离线加载这些组件。
+点击下表中对应的压缩包下载并**完整解压**。两个包均内置 CPython 3.13、声音识别依赖和 AutoFishing 插件。首次启动及日常钓鱼均可离线加载这些组件。如果下载的是 GitHub 源码，请先按文末说明构建便携包。
 
 | 客户端 | 压缩包 | 双击启动助手 | 双击关闭助手 |
 | --- | --- | --- | --- |
-| Windows 10 / 11 x64，原生魔兽世界正式服 | AutoFishing-Windows-x64.zip | `Start.cmd` | `Stop.cmd` |
-| Apple Silicon Mac，macOS 14 或以上，CrossOver 正式服 | AutoFishing-macOS-arm64.zip | `启动钓鱼.command` | `关闭钓鱼.command` |
+| Windows 10 / 11 x64，原生魔兽世界正式服 | [AutoFishing-Windows-x64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-Windows-x64.zip) | `Start.cmd` | `Stop.cmd` |
+| Apple Silicon Mac，macOS 14 或以上，CrossOver 正式服 | [AutoFishing-macOS-arm64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-macOS-arm64.zip) | `启动钓鱼.command` | `关闭钓鱼.command` |
 
 ## 开始和停止
 
