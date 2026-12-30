@@ -15,11 +15,13 @@
 | Windows 10 / 11 x64，原生魔兽世界正式服 | [AutoFishing-Windows-x64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-Windows-x64.zip) | `Start.cmd` | `Stop.cmd` |
 | Apple Silicon Mac，macOS 14 或以上，CrossOver 正式服 | [AutoFishing-macOS-arm64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-macOS-arm64.zip) | `Start.command` | `Stop.command` |
 
+游戏内提示和抛竿计数跟随客户端语言。简体和繁体中文客户端分别显示简体和繁体中文，其他客户端显示英文。桌面助手的终端提示仍为中文。
+
 ## 开始和停止
 
 1. 登录已经学习钓鱼的角色，站到水边，面向水面。保持游戏窗口可见。
 2. 启动助手。Windows 通过正在运行的 `_retail_\Wow.exe` 查找插件目录；Mac 在 CrossOver 容器中查找。看到「插件已更新」时在游戏里输入 `/reload`。如果新插件仍未出现在列表，退出游戏并重新登录。
-3. 在游戏聊天框输入 **`/afish`**。左上角色标旁显示 **已抛 N 杆**，每次启动从 0 开始，成功进入钓鱼引导时加 1。角色提前取消的已抛竿仍计数；没有成功施放的按键重试不计。
+3. 在游戏聊天框输入 **`/afish`**。左上角的色标旁会显示抛竿次数（简体中文为「已抛 N 杆」，繁体中文为「已拋 N 竿」，英文为 `Casts: N`）。每次启动从 0 开始，成功进入钓鱼引导时加 1。角色提前取消的已抛竿仍计数，未成功施放的按键重试不计。
 4. 游戏保持前台。助手先用约 6 秒学习三种鱼漂声，然后自动抛竿、收竿、拾取和重抛。终端单独报告拾取次数。
 5. 再次输入 **`/afish`** 停止并恢复设置。关闭助手窗口或按 Ctrl+C 可退出程序。进战、死亡、离开当前世界或 90 秒没有钓鱼活动也会停止插件。
 

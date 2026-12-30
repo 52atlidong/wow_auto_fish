@@ -17,14 +17,14 @@ Download the ZIP for your platform from the table below and **extract the entire
 | Native Windows 10 or 11, x64 | [AutoFishing-Windows-x64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-Windows-x64.zip) | `Start.cmd` | `Stop.cmd` |
 | CrossOver on Apple Silicon, macOS 14 or later | [AutoFishing-macOS-arm64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-macOS-arm64.zip) | `Start.command` | `Stop.command` |
 
-The addon and helper display messages in Chinese.
+In-game messages and the cast counter follow the WoW client language. Simplified and Traditional Chinese clients use their respective Chinese text. All other clients use English. The desktop helper's terminal messages are in Chinese.
 
 ## Start fishing
 
 1. Log in with a character who knows Fishing. Stand near the water, face it, and keep the game window visible.
 2. Double-click the start script for your platform. On Windows, the helper locates the addon folder using the running `_retail_\Wow.exe` process. On macOS, it searches CrossOver bottles. If you see `插件已更新` (addon updated), enter `/reload` in game. If the addon still does not appear, restart the game.
 3. Enter **`/afish`** in game chat and return focus to the game. The helper spends about six seconds learning three splash sounds, then starts fishing. Keep the game in the foreground.
-4. Check the counter beside the marker. `已抛 N 杆` means “N casts.” It resets at the start of each session and increments when Fishing begins channeling. Canceling a cast after that point still counts. Failed keypress attempts do not count. The terminal reports loots separately.
+4. Check the `Casts: N` counter beside the marker. It resets at the start of each session and increments when Fishing begins channeling. Canceling a cast after that point still counts. Failed keypress attempts do not count. The terminal tracks loot separately.
 
 ## Stop fishing
 

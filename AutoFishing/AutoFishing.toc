@@ -1,6 +1,8 @@
 ## Interface: 120105
 ## Title: AutoFishing
-## Notes: 与桌面助手配合，使用 /afish 开始或停止钓鱼
+## Notes: Use /afish to start or stop fishing with the desktop helper.
+## Notes-zhCN: 与桌面助手配合，使用 /afish 开始或停止钓鱼。
+## Notes-zhTW: 搭配桌面助手，使用 /afish 開始或停止釣魚。
 ## Version: 1.0.0
 ## SavedVariables: AutoFishingRestore
 AutoFishing.lua

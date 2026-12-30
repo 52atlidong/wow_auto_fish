@@ -1,3 +1,34 @@
+local messages = {
+    enUS = {
+        casts = "Casts: %d",
+        ready = "AutoFishing is ready. Type /afish again to stop.",
+        stopped = "AutoFishing stopped.",
+        unavailable = "AutoFishing requires you to be alive and out of combat.",
+        missingSkill = "AutoFishing could not find the Fishing skill.",
+        idle = "AutoFishing restored your settings after 90 seconds without fishing.",
+        sampleFailed = "AutoFishing could not play the bobber sound. Check your sound effects settings.",
+    },
+    zhCN = {
+        casts = "已抛 %d 杆",
+        ready = "自动钓鱼已就绪，再次输入 /afish 可停止。",
+        stopped = "自动钓鱼：已停止。",
+        unavailable = "自动钓鱼：请在脱战且存活时开始。",
+        missingSkill = "自动钓鱼：未找到钓鱼技能。",
+        idle = "自动钓鱼：90 秒没有钓鱼活动，已恢复设置。",
+        sampleFailed = "自动钓鱼：客户端未能播放鱼漂样本，请检查游戏音效。",
+    },
+    zhTW = {
+        casts = "已拋 %d 竿",
+        ready = "自動釣魚已就緒，再次輸入 /afish 可停止。",
+        stopped = "自動釣魚：已停止。",
+        unavailable = "自動釣魚：請在脫離戰鬥且存活時開始。",
+        missingSkill = "自動釣魚：找不到釣魚技能。",
+        idle = "自動釣魚：90 秒內沒有釣魚活動，已還原設定。",
+        sampleFailed = "自動釣魚：無法播放浮標音效，請檢查遊戲音效設定。",
+    },
+}
+local text = messages[GetLocale()] or messages.enUS
+
 local owner = CreateFrame("Frame")
 local marker = CreateFrame("Frame", nil, UIParent)
 marker:SetFrameStrata("TOOLTIP")
@@ -71,12 +102,12 @@ local function stop(message)
     endSample()
     if ticker then ticker:Cancel(); ticker = nil end
     if InCombatLockdown() then cleanupPending = true else restore() end
-    if message then print("自动钓鱼：" .. message) end
+    if message then print(message) end
 end
 
 local function update()
     if GetTime() - lastActivity > 90 then
-        stop("90 秒没有钓鱼活动，已恢复设置。")
+        stop(text.idle)
         return
     end
     local typing = GetCurrentKeyBoardFocus and GetCurrentKeyBoardFocus()
@@ -107,7 +138,7 @@ calibrateButton:SetScript("OnClick", function()
             if generation ~= epoch then return end
             local played, handle = PlaySoundFile(samples[index], "SFX")
             sampleHandle = handle
-            if not played then stop("客户端未能播放鱼漂样本，请检查游戏音效。") end
+            if not played then stop(text.sampleFailed) end
         end)
         C_Timer.After(2.0, function() sample(index + 1) end)
     end
@@ -116,11 +147,11 @@ end)
 
 local function start()
     if InCombatLockdown() or UnitIsDeadOrGhost("player") then
-        print("自动钓鱼：请在脱战且存活时开始。")
+        print(text.unavailable)
         return
     end
     local name = C_Spell.GetSpellName(131474) or C_Spell.GetSpellName(7620)
-    if not name then print("自动钓鱼：未找到钓鱼技能。") return end
+    if not name then print(text.missingSkill) return end
     restore()
     for key, value in pairs(settings) do temporarySetting(key, value) end
     if tonumber(C_CVar.GetCVar("Sound_MasterVolume")) == 0 then temporarySetting("Sound_MasterVolume", "0.25") end
@@ -130,18 +161,18 @@ local function start()
     SetOverrideBindingClick(owner, true, "F8", "AutoFishingSampleButton")
     active, calibrating, lineOut, lootOpen = true, false, false, false
     casts = 0
-    castLabel:SetText("已抛 0 杆")
+    castLabel:SetFormattedText(text.casts, casts)
     readyAt, lastLineAt = 0, -100
     lastActivity = GetTime()
     paint(READY)
     update()
     ticker = C_Timer.NewTicker(0.1, update)
-    print("自动钓鱼已就绪，再次输入 /afish 可停止。")
+    print(text.ready)
 end
 
 SLASH_AUTOFISHING1 = "/afish"
 SlashCmdList.AUTOFISHING = function()
-    if active then stop("已停止。") else start() end
+    if active then stop(text.stopped) else start() end
 end
 
 for _, event in ipairs({"PLAYER_LOGIN", "PLAYER_LOGOUT", "PLAYER_LEAVING_WORLD",
@@ -159,11 +190,11 @@ owner:SetScript("OnEvent", function(_, event, unit, castGUID, spellID)
     if not active then return end
     if event == "PLAYER_LOGOUT" or event == "PLAYER_LEAVING_WORLD"
         or event == "PLAYER_REGEN_DISABLED" or event == "PLAYER_DEAD" then
-        stop("已停止。")
+        stop(text.stopped)
     elseif event == "UNIT_SPELLCAST_CHANNEL_START" and not issecretvalue(spellID) and fishingSpells[spellID] then
         if not lineOut then
             casts = casts + 1
-            castLabel:SetFormattedText("已抛 %d 杆", casts)
+            castLabel:SetFormattedText(text.casts, casts)
         end
         lineOut = true
         lastLineAt = GetTime()
