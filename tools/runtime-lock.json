@@ -1,0 +1,42 @@
+{
+  "python-3.13.17-embed-amd64.zip": [
+    "https://www.python.org/ftp/python/3.13.17/python-3.13.17-embed-amd64.zip",
+    "9e35319bffedab8b36ad44d8f377cb4f1733bcec257a0b6d04d94f01486ddb38"
+  ],
+  "cpython-3.13.18+20261123-aarch64-apple-darwin-install_only_stripped.tar.gz": [
+    "https://github.com/astral-sh/python-build-standalone/releases/download/20261123/cpython-3.13.18%2B20261123-aarch64-apple-darwin-install_only_stripped.tar.gz",
+    "1ee404a045f3de0e4ed59476fc9ec8c24ddece1e2a4c549a192a04b04b03b8c1"
+  ],
+  "numpy-2.4.6-cp313-cp313-macosx_14_0_arm64.whl": [
+    "https://files.pythonhosted.org/packages/97/12/70b5d0d7c15e1ebb8a6a84a8caa1d19e181d84fb58bb6d70aca29099dec1/numpy-2.4.6-cp313-cp313-macosx_14_0_arm64.whl",
+    "043191bfa8eab18c776647b62723ac9dddece59743b13f49b2016094129c2b3f"
+  ],
+  "numpy-2.4.6-cp313-cp313-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/b5/cd/9cc4dc876fb065d5c220aae4d5e14826b2715331bb7618ce1fb07a679d99/numpy-2.4.6-cp313-cp313-win_amd64.whl",
+    "c4fc99836233ea196540b17ab0983aff60ed07941751930f5f4d05bc3b3b7359"
+  ],
+  "mss-10.2.0-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/f2/c3/313e14f245c79b4c05bd0f3a84a4813aa26fa10f8993aebd91d04c5fad3f/mss-10.2.0-py3-none-any.whl",
+    "e79f428899280e7e64e38365b5bfed683851ebea807eeaeadaf06eb8e0d67197"
+  ],
+  "capture_system_or_process_audio-1.3.1-cp311-abi3-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/ed/89/df4ac299fdaaa250b26005e1949096d28f488fc478011dafe0a092ec6944/capture_system_or_process_audio-1.3.1-cp311-abi3-win_amd64.whl",
+    "db8fe9e1297800f3ff8bc21ccf229dfb7ed9482f718249a244f25b4fd907eab3"
+  ],
+  "soundcard-0.4.6-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/4c/be/eb381e700a61b4ce899e14850d7ae78f9600fd2f8b58b4c52b8714e81917/soundcard-0.4.6-py3-none-any.whl",
+    "ab44b8c1033ac6ec49c5d618ce096dab9b60c7d7a427c92bef15856e5ebb3e09"
+  ],
+  "cffi-2.1.1-cp313-cp313-win_amd64.whl": [
+    "https://files.pythonhosted.org/packages/60/a6/8b149b2c3f2e11aaa1618ef64500b45f50f22c57a977a4dff1aff1f91042/cffi-2.1.1-cp313-cp313-win_amd64.whl",
+    "1aa5645c30469b09530c4ebca77ebf8f17618293c58f8549cb1a543a50236e7d"
+  ],
+  "pycparser-3.12-py3-none-any.whl": [
+    "https://files.pythonhosted.org/packages/b6/ae/315bbeee126a769cbde43cf4908acb4b40408d8bf8bbf334dd7368d8dadf/pycparser-3.12-py3-none-any.whl",
+    "a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"
+  ],
+  "cspa-license.txt": [
+    "https://raw.githubusercontent.com/s0d3s/capture-system-or-process-audio/v1.3.1/LICENSE-MIT",
+    "c0436eca10431b011dc899f3b07261bf0bf6b53642ee7724d20ba89e98894e2a"
+  ]
+}
