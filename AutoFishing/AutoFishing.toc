@@ -5,4 +5,5 @@
 ## Notes-zhTW: 搭配桌面助手，使用 /afish 開始或停止釣魚。
 ## Version: 1.0.0
 ## SavedVariables: AutoFishingRestore
+Locales.lua
 AutoFishing.lua

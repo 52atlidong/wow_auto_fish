@@ -45,6 +45,18 @@ class FishingTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "校准失败"):
             session.observe(6, 0.5)
 
+    def test_installer_upgrades_addon_with_locales(self):
+        with TemporaryDirectory() as folder:
+            retail = Path(folder)
+            target = retail / "Interface/AddOns/AutoFishing"
+            target.mkdir(parents=True)
+            (target / "AutoFishing.toc").write_text("## SavedVariables: AutoFishingRestore\nAutoFishing.lua\n")
+            (target / "AutoFishing.lua").write_text("-- old version")
+            install_addon(retail)
+            source = Path(__file__).resolve().parents[1] / "AutoFishing"
+            for name in ("Locales.lua", "AutoFishing.lua", "AutoFishing.toc"):
+                self.assertEqual((target / name).read_bytes(), (source / name).read_bytes())
+
     def test_installer_preserves_unrelated_addon(self):
         with TemporaryDirectory() as folder:
             retail = Path(folder)

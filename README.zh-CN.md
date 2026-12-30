@@ -64,3 +64,7 @@
 Windows 上可用 `py -3` 替代 `python3`。构建 macOS 包需要 Apple Silicon Mac 和 Xcode 命令行工具。
 
 解压后，进入包目录运行 `.\Start.cmd --self-test`（Windows）或 `./Start.command --self-test`（macOS）。开发时也可以在仓库根目录用包内的 Python 运行 `Tests/test_fishing.py`，用 Lua 5.1 运行 `Tests/addon_counter.lua`。
+
+## 维护翻译
+
+游戏内文案集中在 `AutoFishing/Locales.lua`。修改时请保持 `enUS`、`zhCN` 和 `zhTW` 的键名和格式占位符一致，缺少翻译的条目会回退到英文。插件列表说明在 `AutoFishing/AutoFishing.toc` 的 `Notes` 字段中维护，该文件会先加载文案，再加载 `AutoFishing.lua`。

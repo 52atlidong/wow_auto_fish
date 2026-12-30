@@ -23,7 +23,7 @@ def install_addon(retail):
         raise RuntimeError(f"已有其他同名插件，请检查 {target}")
     target.mkdir(exist_ok=True)
     changed = False
-    for name in ("AutoFishing.lua", "AutoFishing.toc"):
+    for name in ("Locales.lua", "AutoFishing.lua", "AutoFishing.toc"):
         data = (source / name).read_bytes()
         dest = target / name
         if dest.is_file() and dest.read_bytes() == data:

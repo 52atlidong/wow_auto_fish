@@ -45,7 +45,13 @@ local function emit(event, ...) events[event]:OnEvent(event, ...) end
 local function check(client, counter, ready, stopped, unavailable, missing, idle, sound)
     locale, events, label, bindings = client, {}, "", {}
     SlashCmdList = {}
-    dofile("AutoFishing/AutoFishing.lua")
+    local addon = {}
+    for line in io.lines("AutoFishing/AutoFishing.toc") do
+        local file = line:match("^([%w_]+%.lua)%s*$")
+        if file then
+            assert(loadfile("AutoFishing/" .. file))("AutoFishing", addon)
+        end
+    end
     emit("PLAYER_LOGIN")
     local toggle = SlashCmdList.AUTOFISHING
     assert(SLASH_AUTOFISHING1 == "/afish")

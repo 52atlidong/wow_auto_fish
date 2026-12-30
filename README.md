@@ -69,3 +69,7 @@ Run the appropriate command from the repository root with Python 3. The first bu
 On Windows, you can use `py -3` in place of `python3`. Building the macOS package requires an Apple Silicon Mac with Xcode Command Line Tools.
 
 From the extracted package directory, run `.\Start.cmd --self-test` on Windows or `./Start.command --self-test` on macOS. This replays a test session offline without sending keystrokes. For development, run `Tests/test_fishing.py` with the bundled Python interpreter and `Tests/addon_counter.lua` with Lua 5.1 from the repository root.
+
+## Editing translations
+
+Edit in-game messages in `AutoFishing/Locales.lua`. Use the same keys and format placeholders in `enUS`, `zhCN`, and `zhTW`. Missing translations fall back to English. The addon list description lives in the `Notes` fields of `AutoFishing/AutoFishing.toc`, which loads the translations before `AutoFishing.lua`.
