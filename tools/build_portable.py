@@ -48,9 +48,9 @@ def build(target):
             subprocess.run(["tar", "-xzf", archive, "-C", root], check=True)
             (root / "python").rename(runtime)
             site = runtime / "lib/python3.13/site-packages"
-            launcher = "启动钓鱼.command"
+            launcher = "Start.command"
             shutil.copy2(ROOT / "portable" / launcher, root)
-            shutil.copy2(ROOT / "关闭钓鱼.command", root)
+            shutil.copy2(ROOT / "Stop.command", root)
             (root / "bin").mkdir()
             subprocess.run(["xcrun", "swiftc", "-O", "-target", "arm64-apple-macos14.0",
                             ROOT / "mac/Marker.swift", ROOT / "mac/main.swift", "-o", root / "bin/capture"], check=True)

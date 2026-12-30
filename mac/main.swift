@@ -201,7 +201,7 @@ if checkOnly {
     say("魔兽窗口 \(gameWindows().isEmpty ? "未发现" : "已发现")；屏幕与系统音频 \(screenAllowed ? "已授权" : "待授权")；模拟按键 \(inputAllowed ? "已授权" : "待授权")。")
     exit(screenAllowed && inputAllowed && !gameWindows().isEmpty ? 0 : 1)
 }
-guard CommandLine.arguments.dropFirst() == ["--bridge"] else { die("请通过启动钓鱼.command 运行。") }
+guard CommandLine.arguments.dropFirst() == ["--bridge"] else { die("请通过 Start.command 运行。") }
 let lockPath = (NSTemporaryDirectory() as NSString).appendingPathComponent("AutoFishing.lock")
 let lockFD = open(lockPath, O_CREAT | O_RDWR | O_NOFOLLOW, 0o600)
 guard lockFD >= 0, flock(lockFD, LOCK_EX | LOCK_NB) == 0 else { die("已有钓鱼助手运行，或无法锁定当前会话。") }

@@ -15,7 +15,7 @@ Download the ZIP for your platform from the table below and **extract the entire
 | Game client | Package | Start helper | Stop helper |
 | --- | --- | --- | --- |
 | Native Windows 10 or 11, x64 | [AutoFishing-Windows-x64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-Windows-x64.zip) | `Start.cmd` | `Stop.cmd` |
-| CrossOver on Apple Silicon, macOS 14 or later | [AutoFishing-macOS-arm64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-macOS-arm64.zip) | `启动钓鱼.command` | `关闭钓鱼.command` |
+| CrossOver on Apple Silicon, macOS 14 or later | [AutoFishing-macOS-arm64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-macOS-arm64.zip) | `Start.command` | `Stop.command` |
 
 The addon and helper display messages in Chinese.
 
@@ -30,7 +30,7 @@ The addon and helper display messages in Chinese.
 
 Enter **`/afish`** again to stop the addon and restore settings. The addon also stops on combat, death, leaving the world, or 90 seconds without fishing activity.
 
-To exit the desktop helper, double-click the stop script, close the terminal window, or press Ctrl+C. You can also run `.\Start.cmd --stop` on Windows or `./启动钓鱼.command --stop` on macOS. This stops keystrokes immediately. If the addon is still active, enter `/afish` to restore settings immediately or wait for the inactivity timeout.
+To exit the desktop helper, double-click the stop script, close the terminal window, or press Ctrl+C. You can also run `.\Start.cmd --stop` on Windows or `./Start.command --stop` on macOS. This stops keystrokes immediately. If the addon is still active, enter `/afish` to restore settings immediately or wait for the inactivity timeout.
 
 | Temporary key | Action |
 | --- | --- |
@@ -68,4 +68,4 @@ Run the appropriate command from the repository root with Python 3. The first bu
 
 On Windows, you can use `py -3` in place of `python3`. Building the macOS package requires an Apple Silicon Mac with Xcode Command Line Tools.
 
-From the extracted package directory, run `.\Start.cmd --self-test` on Windows or `./启动钓鱼.command --self-test` on macOS. This replays a test session offline without sending keystrokes. For development, run `Tests/test_fishing.py` with the bundled Python interpreter and `Tests/addon_counter.lua` with Lua 5.1 from the repository root.
+From the extracted package directory, run `.\Start.cmd --self-test` on Windows or `./Start.command --self-test` on macOS. This replays a test session offline without sending keystrokes. For development, run `Tests/test_fishing.py` with the bundled Python interpreter and `Tests/addon_counter.lua` with Lua 5.1 from the repository root.

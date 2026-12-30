@@ -13,7 +13,7 @@
 | 客户端 | 压缩包 | 双击启动助手 | 双击关闭助手 |
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64，原生魔兽世界正式服 | [AutoFishing-Windows-x64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-Windows-x64.zip) | `Start.cmd` | `Stop.cmd` |
-| Apple Silicon Mac，macOS 14 或以上，CrossOver 正式服 | [AutoFishing-macOS-arm64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-macOS-arm64.zip) | `启动钓鱼.command` | `关闭钓鱼.command` |
+| Apple Silicon Mac，macOS 14 或以上，CrossOver 正式服 | [AutoFishing-macOS-arm64.zip](https://github.com/52atlidong/wow_auto_fish/releases/latest/download/AutoFishing-macOS-arm64.zip) | `Start.command` | `Stop.command` |
 
 ## 开始和停止
 
@@ -23,9 +23,9 @@
 4. 游戏保持前台。助手先用约 6 秒学习三种鱼漂声，然后自动抛竿、收竿、拾取和重抛。终端单独报告拾取次数。
 5. 再次输入 **`/afish`** 停止并恢复设置。关闭助手窗口或按 Ctrl+C 可退出程序。进战、死亡、离开当前世界或 90 秒没有钓鱼活动也会停止插件。
 
-要从游戏外关闭桌面助手，双击解压目录里的 **`关闭钓鱼.command`**（Mac）或 **`Stop.cmd`**（Windows）。助手退出后会立即停止发送按键。如果游戏内插件仍然开启，它会在 90 秒无钓鱼活动后恢复设置。要立即恢复设置，可以在游戏中再输入一次 `/afish`。
+要从游戏外关闭桌面助手，双击解压目录里的 **`Stop.command`**（Mac）或 **`Stop.cmd`**（Windows）。助手退出后会立即停止发送按键。如果游戏内插件仍然开启，它会在 90 秒无钓鱼活动后恢复设置。要立即恢复设置，可以在游戏中再输入一次 `/afish`。
 
-从终端也可以关闭助手。macOS 使用 `./启动钓鱼.command --stop`，Windows 使用 `.\Start.cmd --stop`。
+从终端也可以关闭助手。macOS 使用 `./Start.command --stop`，Windows 使用 `.\Start.cmd --stop`。
 
 | 临时按键 | 用途 |
 | --- | --- |
@@ -61,4 +61,4 @@
 
 Windows 上可用 `py -3` 替代 `python3`。构建 macOS 包需要 Apple Silicon Mac 和 Xcode 命令行工具。
 
-解压后，进入包目录运行 `.\Start.cmd --self-test`（Windows）或 `./启动钓鱼.command --self-test`（macOS）。开发时也可以在仓库根目录用包内的 Python 运行 `Tests/test_fishing.py`，用 Lua 5.1 运行 `Tests/addon_counter.lua`。
+解压后，进入包目录运行 `.\Start.cmd --self-test`（Windows）或 `./Start.command --self-test`（macOS）。开发时也可以在仓库根目录用包内的 Python 运行 `Tests/test_fishing.py`，用 Lua 5.1 运行 `Tests/addon_counter.lua`。
